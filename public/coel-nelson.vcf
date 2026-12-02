@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Coel Nelson
+N:Nelson;Coel;;;
+NICKNAME:Coel
+ORG:Coel Nelson
+TITLE:Local Web Developer & Digital Solutions Specialist
+TEL;TYPE=CELL:+19073986563
+EMAIL;TYPE=INTERNET:coeldnelson@outlook.com
+ADR;TYPE=WORK:;;;Kenai Peninsula;;Alaska;;;United States
+URL:https://coel-portfolio.vercel.app/
+NOTE:Serving the Kenai Peninsula, Alaska — local websites, digital solutions, technical operations.
+END:VCARD
